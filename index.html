@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roamly Travels – Curated Tours &amp; Holiday Packages</title>
+  <meta name="description" content="Roamly Travels offers curated tour packages to the Maldives, Paris, Bali and New York.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Roamly Travels home">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M16 8l-2 6-6 2 2-6z"/></svg>
+        <span>Roamly</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Toggle navigation menu"><span></span><span></span><span></span></label>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#itinerary">Itinerary</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact" class="btn btn-small">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="top">
+      <img class="hero-bg" src="images/hero.svg" alt="Mountain valley with a calm blue lake and pine forest at dawn">
+      <div class="hero-content">
+        <h1>Explore the world, one trip at a time</h1>
+        <p>Handpicked destinations, fair prices and local guides. Tell us where you want to go and we plan the rest.</p>
+        <a class="btn btn-accent" href="#packages">View tour packages</a>
+      </div>
+    </section>
+
+    <!-- ========== DESTINATIONS ========== -->
+    <section class="section" id="destinations" aria-labelledby="dest-title">
+      <div class="container">
+        <h2 id="dest-title">Popular destinations</h2>
+        <p class="section-intro">Four places our travellers book again and again.</p>
+        <ul class="grid grid-4 card-list">
+          <li><article class="card">
+            <img src="images/maldives.svg" alt="Sunset over turquoise water with overwater huts in the Maldives" loading="lazy">
+            <div class="card-body"><h3>Maldives</h3><p>Clear water, white sand and overwater villas.</p></div>
+          </article></li>
+          <li><article class="card">
+            <img src="images/paris.svg" alt="Eiffel Tower and rooftops of Paris at dusk" loading="lazy">
+            <div class="card-body"><h3>Paris</h3><p>Cafés, museums and evenings on the Seine.</p></div>
+          </article></li>
+          <li><article class="card">
+            <img src="images/bali.svg" alt="Green rice terraces and a temple gate in Bali" loading="lazy">
+            <div class="card-body"><h3>Bali</h3><p>Rice terraces, temples and quiet beaches.</p></div>
+          </article></li>
+          <li><article class="card">
+            <img src="images/newyork.svg" alt="New York skyline with the Statue of Liberty" loading="lazy">
+            <div class="card-body"><h3>New York</h3><p>Skyscrapers, street food and Broadway.</p></div>
+          </article></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== PACKAGES ========== -->
+    <section class="section section-tint" id="packages" aria-labelledby="pack-title">
+      <div class="container">
+        <h2 id="pack-title">Tour packages</h2>
+        <p class="section-intro">Flights, stays and activities bundled. Prices are per person.</p>
+        <ul class="grid grid-3 card-list">
+          <li><article class="card package">
+            <img src="images/maldives.svg" alt="Maldives beach resort at sunset" loading="lazy">
+            <div class="card-body">
+              <span class="badge">Best seller</span>
+              <h3>Maldives Escape</h3>
+              <p class="meta">5 days / 4 nights</p>
+              <ul class="checks"><li>Beach villa stay</li><li>Snorkelling trip</li><li>Island hopping</li></ul>
+              <div class="price-row"><p class="price">$1,499</p><a class="btn btn-small" href="#contact">Enquire</a></div>
+            </div>
+          </article></li>
+          <li><article class="card package">
+            <img src="images/paris.svg" alt="Paris skyline with the Eiffel Tower" loading="lazy">
+            <div class="card-body">
+              <h3>Paris Discovery</h3>
+              <p class="meta">5 days / 4 nights</p>
+              <ul class="checks"><li>Eiffel Tower and Louvre</li><li>Seine river cruise</li><li>Central boutique hotel</li></ul>
+              <div class="price-row"><p class="price">$1,199</p><a class="btn btn-small" href="#contact">Enquire</a></div>
+            </div>
+          </article></li>
+          <li><article class="card package">
+            <img src="images/bali.svg" alt="Bali rice terraces" loading="lazy">
+            <div class="card-body">
+              <h3>Bali Adventure</h3>
+              <p class="meta">6 days / 5 nights</p>
+              <ul class="checks"><li>Temple tours</li><li>Rice terrace trek</li><li>Beach day in Uluwatu</li></ul>
+              <div class="price-row"><p class="price">$999</p><a class="btn btn-small" href="#contact">Enquire</a></div>
+            </div>
+          </article></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="section" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <h2 id="how-title">How it works</h2>
+        <ol class="grid grid-4 steps">
+          <li><span class="step-num" aria-hidden="true">1</span><h3>Pick a destination</h3><p>Browse our packages or ask for a custom trip.</p></li>
+          <li><span class="step-num" aria-hidden="true">2</span><h3>Send an enquiry</h3><p>Share dates, budget and group size.</p></li>
+          <li><span class="step-num" aria-hidden="true">3</span><h3>Get your plan</h3><p>An advisor replies within one working day.</p></li>
+          <li><span class="step-num" aria-hidden="true">4</span><h3>Travel</h3><p>Pack your bags. We handle bookings and support.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== ITINERARY ========== -->
+    <section class="section section-tint" id="itinerary" aria-labelledby="iti-title">
+      <div class="container narrow">
+        <h2 id="iti-title">Sample itinerary: Bali Adventure</h2>
+        <p class="section-intro">Tap a day to see the plan.</p>
+        <div class="accordion">
+          <details open><summary>Day 1 – Arrival in Denpasar</summary><p>Airport pickup, check-in at your Ubud villa and a welcome dinner.</p></details>
+          <details><summary>Day 2 – Temples and culture</summary><p>Visit Tanah Lot and Uluwatu temples with a local guide, then watch a Kecak dance at sunset.</p></details>
+          <details><summary>Day 3 – Rice terrace trek</summary><p>Morning walk through Tegallalang terraces, followed by a cooking class.</p></details>
+          <details><summary>Day 4 – Beach day</summary><p>Free time at Uluwatu beach, optional surf lesson.</p></details>
+          <details><summary>Day 5 – Waterfalls and spa</summary><p>Swim at Tegenungan waterfall and end the day with a traditional Balinese massage.</p></details>
+          <details><summary>Day 6 – Departure</summary><p>Breakfast, souvenir shopping and airport transfer.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== REVIEWS ========== -->
+    <section class="section" id="reviews" aria-labelledby="rev-title">
+      <div class="container">
+        <h2 id="rev-title">What travellers say</h2>
+        <ul class="grid grid-3 card-list">
+          <li><blockquote class="review">
+            <p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>“The Maldives trip was perfectly planned. Every transfer was on time and the villa was stunning.”</p>
+            <footer>Ananya R., Delhi</footer>
+          </blockquote></li>
+          <li><blockquote class="review">
+            <p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>“Our Paris guide knew every hidden café. Best value package we have booked.”</p>
+            <footer>Rahul &amp; Meera, Pune</footer>
+          </blockquote></li>
+          <li><blockquote class="review">
+            <p class="stars" role="img" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p>“Bali was relaxed and well organised. Support answered our messages within minutes.”</p>
+            <footer>Karan S., Mumbai</footer>
+          </blockquote></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== BLOG + ASIDE ========== -->
+    <section class="section section-tint" id="blog" aria-labelledby="blog-title">
+      <div class="container blog-layout">
+        <div>
+          <h2 id="blog-title">Travel notes</h2>
+          <article class="post"><h3><a href="#blog">5 things to pack for a beach trip</a></h3><p class="meta">12 Nov 2026 · 4 min read</p><p>Reef-safe sunscreen, a dry bag and three other items people forget.</p></article>
+          <article class="post"><h3><a href="#blog">How to spend 48 hours in Paris</a></h3><p class="meta">28 Oct 2026 · 6 min read</p><p>A walking route that covers the classics without the queues.</p></article>
+          <article class="post"><h3><a href="#blog">Best time to visit Bali</a></h3><p class="meta">09 Oct 2026 · 5 min read</p><p>Dry season versus shoulder season, and what each means for prices.</p></article>
+        </div>
+        <aside class="newsletter" aria-labelledby="news-title">
+          <h3 id="news-title">Get deal alerts</h3>
+          <p>One email a month with new packages and offers.</p>
+          <form action="#" method="post">
+            <label for="news-email">Email address</label>
+            <input type="email" id="news-email" name="email" placeholder="you@example.com" required>
+            <button type="submit" class="btn btn-accent">Subscribe</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========== INQUIRY FORM ========== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container narrow">
+        <h2 id="contact-title">Plan your trip</h2>
+        <p class="section-intro">Fill in the form and an advisor will reply within one working day.</p>
+        <form class="inquiry" action="#" method="post">
+          <div class="form-row">
+            <div class="field"><label for="name">Full name</label><input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name"></div>
+            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel"></div>
+            <div class="field">
+              <label for="package">Package</label>
+              <select id="package" name="package" required>
+                <option value="" disabled selected>Choose a package</option>
+                <option>Maldives Escape</option><option>Paris Discovery</option><option>Bali Adventure</option><option>Custom trip</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="date">Travel date</label><input type="date" id="date" name="date" required></div>
+            <div class="field"><label for="guests">Travellers</label><input type="number" id="guests" name="guests" min="1" max="20" value="2" required></div>
+          </div>
+          <fieldset>
+            <legend>Preferred hotel type</legend>
+            <label class="radio"><input type="radio" name="hotel" value="budget"> Budget</label>
+            <label class="radio"><input type="radio" name="hotel" value="standard" checked> Standard</label>
+            <label class="radio"><input type="radio" name="hotel" value="luxury"> Luxury</label>
+          </fieldset>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Tell us about your plans"></textarea></div>
+          <button type="submit" class="btn btn-accent">Send enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo" href="#top"><span>Roamly</span></a>
+        <p>Curated tours and holiday packages since 2015.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-title">Explore</h2>
+        <ul><li><a href="#destinations">Destinations</a></li><li><a href="#packages">Packages</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul>
+      </nav>
+      <address>
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:hello@roamly.example">hello@roamly.example</a></li>
+          <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+          <li>12 Marine Drive, Mumbai</li>
+        </ul>
+      </address>
+      <div>
+        <h2 class="footer-title">Follow us</h2>
+        <ul class="social">
+          <li><a href="#" aria-label="Facebook"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.5-3.2h-3.2V8.7c0-.9.4-1.7 1.8-1.7h1.5V4.2S15.5 4 14.3 4c-2.6 0-4.3 1.6-4.3 4.4v2.4H7.2V14H10v8z"/></svg></a></li>
+          <li><a href="#" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+          <li><a href="#" aria-label="X (Twitter)"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3l-6.6 7.5L22 21h-6.1l-4.8-6.2L5.6 21h-3l7-8L2 3h6.2l4.3 5.7zm-1 16.2h1.7L7.3 4.7H5.5z"/></svg></a></li>
+          <li><a href="#" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2 26 26 0 002 12a26 26 0 00.4 4.8 2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8A26 26 0 0022 12a26 26 0 00-.4-4.8zM10 15V9l5 3z"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Roamly Travels. All rights reserved.</p>
+  </footer>
+</body>
+</html>
